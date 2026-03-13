@@ -1,0 +1,17 @@
+{
+  "name": "news-video",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "render": "node render.js",
+    "render:ffmpeg": "node render-ffmpeg.js"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.435",
+    "@remotion/cli": "^4.0.435",
+    "@remotion/renderer": "^4.0.435",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.0"
+  }
+}
